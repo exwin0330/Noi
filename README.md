@@ -32,3 +32,21 @@
 - 18 [librosa](https://github.com/librosa/librosa) — ビート検出・音ハメ（`librosa/librosa`）
 - 19 [WhisperX](https://github.com/m-bain/whisperX) — 字幕のタイミング自動化（`m-bain/whisperX`）
 - 20 [FFmpeg](https://github.com/FFmpeg/FFmpeg) — 動画の変換・書き出し（`FFmpeg/FFmpeg`）
+
+## 追加候補（2026-12-09）
+
+出典: https://x.com/okapi_fukugyo/status/2121725407867351215 （2026-11-15投稿）
+上記リストと重複する6件（Remotion Skills / Motion / Manim / Lottie Web / Blender / Three.js）は除き、新規12件のみ追加。安全性チェック: 12件すべて実在する公開リポジトリで、アーカイブ済みではないことを確認。コードのコピー・ダウンロード・実行はしていない。
+
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — 図解アニメーション（`motion-canvas/motion-canvas`）
+- [Ola](https://github.com/franciscop/ola) — 数値の滑らかな変化（`franciscop/ola`）
+- [Anime.js](https://github.com/juliangarnier/anime) — タイムラインや時間差のある動き（`juliangarnier/anime`）
+- [Shifty](https://github.com/jeremyckahn/shifty) — イージングとトゥイーン（`jeremyckahn/shifty`）
+- [Two.js](https://github.com/jonobr1/two.js) — 2Dベクターアニメーション（`jonobr1/two.js`）
+- [TweenJS](https://github.com/CreateJS/TweenJS) — 順序立てたアニメーション（`CreateJS/TweenJS`）
+- [LUME](https://github.com/lume/lume) — HTMLによる3Dシーン（`lume/lume`）
+- [gifenc](https://github.com/mattdesl/gifenc) — GIF書き出し（`mattdesl/gifenc`）
+- [Konva](https://github.com/konvajs/konva) — 操作可能なキャンバス（`konvajs/konva`）
+- [Godot](https://github.com/godotengine/godot) — ゲーム向けアニメーション（`godotengine/godot`）
+- [Babylon.js](https://github.com/BabylonJS/Babylon.js) — 3D描画とアニメーション（`BabylonJS/Babylon.js`）
+- [Proton](https://github.com/drawcall/Proton) — パーティクル（`drawcall/Proton`）
